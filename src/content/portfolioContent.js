@@ -1,70 +1,25 @@
 export const heroContent = {
-  name: "MAHENDRA",
-  surname: "BAGHEL",
-  badge: "Based in Singapore · Available for opportunities",
-  role: "Engineering Lead · Accedo.tv",
-  description: "I architect cross-platform streaming applications for **Paramount+, SBS On Demand** and **Sky NZ** — where one codebase must feel native on a phone, a Samsung TV, a Fire Stick, and a set-top box simultaneously.",
-  rightText: [
-    "9+ years in front-end and cross-platform engineering — from enterprise e-commerce and fintech to large-scale OTT streaming for global broadcasters.",
-    "Specialising in **React Native TV**, focus management for remote-controlled UIs, and engineering teams that ship consistently."
-  ],
-  stats: [
-    { num: "9+", label: "Years experience" },
-    { num: "6", label: "CTV platforms shipped" },
-    { num: "40%", label: "Performance gains on component libraries" },
-    { num: "30%", label: "Reduction in dev effort via tooling" }
+  name: "Mahendra Baghel",
+  headline: ["One codebase.", "Every screen."],
+  lead: "I’m Mahendra Baghel, Engineering Lead at Accedo.tv in Singapore. I build streaming apps for **Paramount+**, **SBS On Demand** and **Sky NZ** that feel native on a phone, a Samsung TV, a Fire Stick and a set‑top box."
+};
+
+export const platformsContent = {
+  title: "Six TV platforms shipped",
+  names: ["Samsung Tizen", "LG webOS", "Android TV", "Fire OS", "Apple tvOS", "Hisense Hubbl"],
+  facts: [
+    { num: "9+", label: "years in front-end and cross-platform engineering" },
+    { num: "40%", label: "performance gain on component libraries" },
+    { num: "30%", label: "less development effort through shared tooling" }
   ]
 };
 
-export const tickerItems = [
-  "React Native", "Samsung Tizen", "LG webOS", "Android TV", "Fire OS", "Apple tvOS",
-  "TypeScript", "Micro-Frontends", "Architecture", "Performance", "Cross-Platform", "Scalability"
-];
-
-export const aboutContent = {
-  eyebrow: "The Stats",
-  title: "A data-driven engineering leader.",
-  intro: "Front-end architecture and cross-platform delivery — specialising in OTT streaming where performance on resource-constrained devices is non-negotiable.",
-  stats: [
-    {
-      num: "9+",
-      label: "Years experience",
-      body: "Across enterprise, fintech, healthcare, and OTT streaming platforms.",
-      variant: "green"
-    },
-    {
-      num: "6",
-      label: "CTV platforms shipped",
-      platforms: ["Samsung Tizen", "LG webOS", "Android TV", "Fire OS", "Apple tvOS", "Hisense Hubbl"]
-    },
-    {
-      label: "Current Base",
-      value: "Singapore",
-      body: "Available for new opportunities.",
-      isLocation: true
-    },
-    {
-      num: "40%",
-      label: "Performance gains",
-      body: "On internal component libraries and CTV rendering pipelines.",
-      variant: "dark"
-    },
-    {
-      num: "30%",
-      label: "Faster dev velocity",
-      body: "Through component libraries, tooling, and AI-assisted engineering workflows."
-    },
-    {
-      label: "Core Focus",
-      chips: ["Perf. Optimization", "Micro-Frontends", "Cross-Platform", "Team Mentorship", "AI-Assisted Dev"],
-      variant: "dark"
-    }
-  ]
-};
-
+/* live: the public site. Its pictures are public/live/<name>-*.webp; front is the smaller screen shown beside it;
+   art is the part of the TV picture without words (centre and width, 0 to 1; tallX is the centre on a phone) */
 export const projectsContent = [
   {
     slug: 'sky-nz',
+    live: { url: 'https://www.skygo.co.nz/', name: 'sky', front: 'phone', art: { x: 0.73, y: 0.41, w: 0.54, tallX: 0.78 } },
     num: '01',
     year: '2025 – Present',
     tag: 'OTT · React Native',
@@ -84,6 +39,7 @@ export const projectsContent = [
   },
   {
     slug: 'sbs',
+    live: { url: 'https://www.sbs.com.au/ondemand/', name: 'sbs', front: 'phone', art: { x: 0.52, y: 0.42, w: 0.66, tallX: 0.63 } },
     num: '02',
     year: '2024',
     tag: 'CTV · Tech Lead',
@@ -103,6 +59,7 @@ export const projectsContent = [
   },
   {
     slug: 'paramount',
+    live: { url: 'https://www.paramountplus.com/', name: 'paramount', front: 'tablet', art: { x: 0.7, y: 0.35, w: 0.6, tallX: 0.8 } },
     num: '03',
     year: '2023 – 2024',
     tag: 'OTT · Architecture',
@@ -197,28 +154,26 @@ export const projectsContent = [
     ]
   },
   {
-    slug: 'goldprice',
+    slug: 'golf-pride',
     num: '08',
     year: '2017 – 2018',
     tag: 'E-commerce',
-    title: 'GoldPrice.org — E-commerce Platform',
-    desc: 'Large-scale gold pricing retail platform with live-updating data aggregated from multiple sources.',
-    outcome: 'One of the largest gold-pricing retail platforms of its kind with real-time feeds.',
-    stack: ['AngularJS', 'Data pipelines'],
-    client: 'GoldPrice.org (via TCS)',
-    sub: 'Real-time E-commerce Platform',
-    context: 'A large retail platform anchored on real-time gold price data scraped and aggregated from multiple sources.',
+    title: 'Golf Pride — E-commerce Website',
+    desc: 'E-commerce website for Golf Pride, the golf grip brand.',
+    stack: ['AngularJS'],
+    client: 'Golf Pride (via TCS)',
+    sub: 'E-commerce Website',
+    context: 'Golf Pride makes grips for golf clubs and sells them online.',
     role: 'Front-End Developer.',
     approach: [
-      'Worked across the storefront and pricing surfaces with live-updating data.',
-      'Gained hands-on knowledge of e-commerce architecture, pricing feeds, and front-end SEO.'
+      'Worked on the front end of the storefront.',
+      'Gained hands-on knowledge of e-commerce architecture and front-end SEO.'
     ]
   }
 ];
 
 export const experienceContent = {
-  eyebrow: "Career Timeline",
-  title: "Nine years. Five companies.",
+  title: "Five companies since 2016",
   intro: "From enterprise portals in Delhi to engineering lead on global OTT platforms in Singapore.",
   items: [
     {
@@ -227,20 +182,20 @@ export const experienceContent = {
       period: "May 2023 — Present",
       body: "Leading front-end and cross-platform engineering on Paramount+, SBS On Demand, and Sky NZ. Own end-to-end delivery — architecture, sprint planning, code reviews, team coordination, and final launch. Established TV-first patterns for focus management, navigation, and performance that became internal best practice across engagements.",
       kpis: [
-        { val: "<em>6</em> months", desc: "SBS On Demand CTV delivered end-to-end" },
-        { val: "<em>4+</em> screens", desc: "Sky NZ — one React Native codebase" },
-        { val: "<em>3</em> clients", desc: "Paramount+, SBS On Demand, Sky NZ" },
-        { val: "<em>↑</em> 40%", desc: "Component library performance improvement" }
+        { val: "6 months", desc: "SBS On Demand CTV delivered end-to-end" },
+        { val: "4+ screens", desc: "Sky NZ — one React Native codebase" },
+        { val: "3 clients", desc: "Paramount+, SBS On Demand, Sky NZ" },
+        { val: "40%", desc: "Component library performance improvement" }
       ]
     },
     {
       role: "Senior Assoc. L2",
-      company: "Publicis Sapient / Credit Agricole CIB · Singapore",
+      company: "Credit Agricole CIB · Singapore",
       period: "Sep 2022 — Apr 2023",
       body: "Built a custom React component library standardising UI elements bank-wide for Credit Agricole CIB's internal corporate-banking platform. Created starter templates that accelerated new product kickoff. Set up a multi-stage CI/CD pipeline with automated quality gates and reporting dashboards.",
       kpis: [
-        { val: "<em>↓</em> 30%", desc: "Reduction in duplicated front-end effort across teams" },
-        { val: "<em>1</em> library", desc: "Component system serving all product teams at the bank" }
+        { val: "30%", desc: "Reduction in duplicated front-end effort across teams" },
+        { val: "1 library", desc: "Component system serving all product teams at the bank" }
       ]
     },
     {
@@ -249,8 +204,8 @@ export const experienceContent = {
       period: "Apr 2021 — Sep 2022",
       body: "Built a Google Maps–powered healthcare territory management SaaS for pharmaceutical clients — enabling field operations teams to draw, visualise, and optimise sales territories across real-world geography. Led the Angular 8 → 12 migration and built a reusable component architecture that improved team delivery speed.",
       kpis: [
-        { val: "<em>↑</em> 20%", desc: "Performance gain from Angular migration" },
-        { val: "Ng <em>12</em>", desc: "Led Angular 8 → 12 migration end-to-end" }
+        { val: "20%", desc: "Performance gain from Angular migration" },
+        { val: "Ng 12", desc: "Led Angular 8 → 12 migration end-to-end" }
       ]
     },
     {
@@ -259,27 +214,23 @@ export const experienceContent = {
       period: "Nov 2018 — Mar 2021",
       body: "Delivered the ETK Finland tax and finance portal end-to-end. Built complex form-heavy modules with Redux state management for a compliance-critical government system. Led several Angular and React framework migrations for enterprise clients across finance and public sector.",
       kpis: [
-        { val: "<em>2+</em> yrs", desc: "Leading front-end on ETK Finland portal" },
-        { val: "Gov<em>Tech</em>", desc: "Tax and compliance systems expertise" }
+        { val: "2+ yrs", desc: "Leading front-end on ETK Finland portal" },
+        { val: "GovTech", desc: "Tax and compliance systems expertise" }
       ]
     },
     {
       role: "Front-End Developer",
       company: "TCS · Delhi",
       period: "May 2016 — Oct 2018",
-      body: "First major enterprise role. Built the Bombardier Incident Management portal from scratch in AngularJS — ticket views, escalation workflows, cross-team collaboration, and progress timelines. Also worked on GoldPrice.org e-commerce platform with live data feeds and pricing pipelines.",
+      body: "First major enterprise role. Built the Bombardier Incident Management portal from scratch in AngularJS — ticket views, escalation workflows, cross-team collaboration, and progress timelines. Also worked on the Golf Pride e-commerce website.",
       kpis: [
-        { val: "<em>2</em> apps", desc: "Bombardier portal + GoldPrice.org e-commerce" },
-        { val: "<em>→</em> Start", desc: "Foundation of an enterprise engineering career" }
+        { val: "2 apps", desc: "Bombardier portal + Golf Pride e-commerce" }
       ]
     }
   ]
 };
 
 export const skillsContent = {
-  eyebrow: "The Skill Matrix",
-  title: "Every platform. Every screen.",
-  intro: "Hover any chip to highlight it. Balancing deep technical expertise with engineering leadership across the full stack.",
   categories: [
     {
       label: "CTV / OTT",
@@ -309,20 +260,12 @@ export const skillsContent = {
 };
 
 export const contactContent = {
-  overline: "Ready to scale?",
-  heading: "SAY HELLO.",
-  cards: [
-    { label: "Status", val: "Available for new roles", isAvail: true },
-    { label: "Email", val: "mahendra.connect@outlook.com", link: "mailto:mahendra.connect@outlook.com" },
-    { label: "Phone (SG)", val: "+65 8731 9500", link: "tel:+6587319500" },
-    { label: "WhatsApp", val: "+91 9424 786497", link: "https://wa.me/919424786497" },
+  heading: "Have a screen to ship?",
+  body: "I’m in Singapore and open to remote.",
+  email: "mahendra.connect@outlook.com",
+  links: [
     { label: "LinkedIn", val: "mahendra-baghel", link: "https://www.linkedin.com/in/mahendra-baghel/" },
-    { label: "Location", val: "Singapore · Open to remote" }
+    { label: "WhatsApp", val: "+91 9424 786497", link: "https://wa.me/919424786497" },
+    { label: "Phone", val: "+65 8731 9500", link: "tel:+6587319500" }
   ]
-};
-
-export const footerContent = {
-  copyright: "© 2025 **Mahendra Baghel**",
-  role: "Engineering Lead · Singapore",
-  tagline: "Designed with Code."
 };
